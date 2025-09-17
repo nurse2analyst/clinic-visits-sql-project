@@ -1,0 +1,7 @@
+patient_id,visit_id,visit_date,visit_type,provider
+1,101,2025-01-05,Wellness,Dr. Patel
+1,102,2025-03-12,Acute,NP Harris
+2,103,2025-02-18,Wellness,Dr. Lee
+3,104,2025-05-09,Acute,Dr. Smith
+4,105,2025-06-21,Follow-up,NP Harris
+5,106,2025-07-11,Wellness,Dr. Lee

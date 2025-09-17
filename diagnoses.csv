@@ -1,0 +1,7 @@
+visit_id,icd10,diagnosis
+101,Z00.00,General adult medical examination
+102,J06.9,Upper respiratory infection
+103,Z00.129,Encounter for routine child health exam
+104,A09,Infectious gastroenteritis
+105,M54.5,Low back pain
+106,R51.9,Headache,unspecified
